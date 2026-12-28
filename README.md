@@ -1,16 +1,23 @@
-## Hi there 👋
+# Plainshelf
 
-<!--
-**plainshelf-ai/plainshelf-ai** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+An AI-powered Shopify business platform.
 
-Here are some ideas to get you started:
+## Vision
+Build a leading AI-powered platform that helps Shopify merchants run and grow their businesses.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Initial Objective
+Develop a focused MVP that solves one meaningful problem for Shopify merchants.
+
+## Primary Business Goal
+Secure our first paying customer by delivering genuine customer value.
+
+## Development Principles
+- Customer value before unnecessary features.
+- Validate demand before expanding.
+- Keep operating costs minimal.
+- Prioritise automation where practical.
+- Protect customer data and credentials.
+- Build reliable, maintainable software.
+
+## Current Stage
+MVP planning and development.
