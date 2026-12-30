@@ -1,0 +1,13 @@
+{
+  "name": "PLAINSHELF Store Guardian",
+  "image": "mcr.microsoft.com/devcontainers/javascript-node:1-22-bookworm",
+  "postCreateCommand": "npm install --global @shopify/cli@latest",
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "Shopify.theme-check-vscode",
+        "dbaeumer.vscode-eslint"
+      ]
+    }
+  }
+}
