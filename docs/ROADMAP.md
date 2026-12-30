@@ -78,4 +78,6 @@ Build the smallest trustworthy product that solves a painful, recurring merchant
 
 ## Current highest-priority action
 
-Run a local implementation spike using Shopify's official React Router TypeScript template, verify it builds and previews on a development store, and validate the first storefront journey against controlled fixtures. In parallel, complete merchant problem validation before committing to ongoing monitoring scope or costs.
+A Node.js 22 GitHub Codespaces development-container configuration and iPhone-friendly setup guide have been committed on `build/store-guardian-cloud-foundation`. Next, create the Codespace only after confirming the billing owner and included usage; do not enable paid usage. Then scaffold Shopify's official React Router TypeScript template, run a real build, and validate the first storefront journey against controlled fixtures. In parallel, complete merchant problem validation before committing to ongoing monitoring scope or costs.
+
+**Implementation status:** Cloud environment configuration is prepared but not yet executed. The Shopify app scaffold, app build, and automated tests do not yet exist or have not yet been run.
