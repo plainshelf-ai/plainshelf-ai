@@ -10,7 +10,7 @@ Build the smallest trustworthy product that solves a painful, recurring merchant
 
 - [x] Establish company vision and product direction in repository README.
 - [x] Create initial product specification.
-- [ ] Review the specification against current official Shopify documentation.
+- [x] Review the proposed MVP scope against current official Shopify documentation; detailed architecture is recorded in TECHNICAL_ARCHITECTURE.md.
 - [ ] Conduct structured merchant interviews with appropriate permission and oversight.
 - [ ] Collect real, non-sensitive examples of storefront failures.
 - [ ] Confirm the highest-value initial journey and target merchant segment.
@@ -20,8 +20,8 @@ Build the smallest trustworthy product that solves a painful, recurring merchant
 
 ## Phase 1 — Technical design
 
-- [ ] Confirm current Shopify app model, API version, authentication, scopes, and distribution requirements from official docs.
-- [ ] Define the smallest viable architecture and deployment plan.
+- [x] Confirm the recommended app foundation, API-version policy, authentication approach, and data-minimization direction from current official docs. Distribution details still require confirmation before launch.
+- [x] Record a proposed modular-monolith architecture and staged implementation plan in TECHNICAL_ARCHITECTURE.md. Hosting/database vendor selection remains open.
 - [ ] Threat-model store tokens, tenant isolation, test execution, evidence storage, and notifications.
 - [ ] Define test reliability, retry rules, timeouts, and false-positive handling.
 - [ ] Define data retention and deletion behavior.
@@ -78,4 +78,4 @@ Build the smallest trustworthy product that solves a painful, recurring merchant
 
 ## Current highest-priority action
 
-Complete customer problem validation and verify the proposed MVP scope against current official Shopify documentation before committing to a detailed implementation architecture.
+Run a local implementation spike using Shopify's official React Router TypeScript template, verify it builds and previews on a development store, and validate the first storefront journey against controlled fixtures. In parallel, complete merchant problem validation before committing to ongoing monitoring scope or costs.
